@@ -9,22 +9,22 @@ A list of awesome MCP Gateway Products. [Open a pull request](https://github.com
 
 200 stars and 2 contributors or more.
 
-* [Bifrost](https://github.com/maximhq/bifrost) ⭐ 10,107 | 🐛 1,685 | 🌐 Go | 📅 2026-11-29 - Open-source AI gateway with MCP support, provider routing, automatic failover, load balancing, and observability.
-* [agentgateway](https://github.com/agentgateway/agentgateway) ⭐ 6,516 | 🐛 393 | 🌐 Rust | 📅 2026-11-29 - Next Generation Agentic Proxy for AI Agents and MCP servers that provides drop-in security, observability, and governance for agent-to-agent and agent-to-tool communication.
+* [Bifrost](https://github.com/maximhq/bifrost) ⭐ 10,131 | 🐛 1,679 | 🌐 Go | 📅 2026-12-01 - Open-source AI gateway with MCP support, provider routing, automatic failover, load balancing, and observability.
+* [agentgateway](https://github.com/agentgateway/agentgateway) ⭐ 6,550 | 🐛 389 | 🌐 Rust | 📅 2026-12-01 - Next Generation Agentic Proxy for AI Agents and MCP servers that provides drop-in security, observability, and governance for agent-to-agent and agent-to-tool communication.
 * [Klavis](https://github.com/Klavis-AI/klavis) ⚠️ Archived - MCP integration platforms that let AI agents use tools reliably at any scale.
-* [Pomerium](https://github.com/pomerium/pomerium) ⭐ 5,121 | 🐛 172 | 🌐 Go | 📅 2026-11-28 - Open-source MCP gateway that secures access to your MCP servers with authentication and access policies, including per-tool controls.
-* [MCP Context Forge](https://github.com/IBM/mcp-context-forge) ⭐ 4,911 | 🐛 1,017 | 🌐 Python | 📅 2026-11-27 - Model Context Protocol gateway & proxy - unify REST, MCP, and A2A with federation, virtual servers, retries, security, and an optional admin UI.
+* [Pomerium](https://github.com/pomerium/pomerium) ⭐ 5,123 | 🐛 176 | 🌐 Go | 📅 2026-12-01 - Open-source MCP gateway that secures access to your MCP servers with authentication and access policies, including per-tool controls.
+* [MCP Context Forge](https://github.com/IBM/mcp-context-forge) ⭐ 4,919 | 🐛 1,039 | 🌐 Python | 📅 2026-11-30 - Model Context Protocol gateway & proxy - unify REST, MCP, and A2A with federation, virtual servers, retries, security, and an optional admin UI.
 * [MetaMCP](https://github.com/metatool-ai/metamcp) ⚠️ Archived - MCP Aggregator, Orchestrator, Middleware, Gateway.
 * [Unla](https://github.com/AmoyLab/Unla) ⭐ 2,269 | 🐛 109 | 🌐 TypeScript | 📅 2026-10-20 - MCP Gateway - A lightweight gateway service that instantly transforms existing MCP Servers and APIs into MCP servers with zero code changes.
-* [Docker MCP Gateway](https://github.com/docker/mcp-gateway) ⭐ 1,655 | 🐛 182 | 🌐 Go | 📅 2026-11-19 - Docker MCP CLI plugin / MCP Gateway.
-* [Obot](https://github.com/obot-platform/obot) ⭐ 1,229 | 🐛 361 | 🌐 Go | 📅 2026-11-25 - Open-source MCP Gateway and AI Platform.
-* [MCP Gateway & Registry](https://github.com/agentic-community/mcp-gateway-registry) ⭐ 1,067 | 🐛 131 | 🌐 Python | 📅 2026-11-28 - Enterprise-ready MCP Gateway & Registry that centralizes AI development tools with secure OAuth authentication, dynamic tool discovery, and unified access for both autonomous AI agents and AI coding assistants. Transform scattered MCP server chaos into governed, auditable tool access with Keycloak/Entra integration.
+* [Docker MCP Gateway](https://github.com/docker/mcp-gateway) ⭐ 1,656 | 🐛 182 | 🌐 Go | 📅 2026-11-19 - Docker MCP CLI plugin / MCP Gateway.
+* [Obot](https://github.com/obot-platform/obot) ⭐ 1,234 | 🐛 361 | 🌐 Go | 📅 2026-11-30 - Open-source MCP Gateway and AI Platform.
+* [MCP Gateway & Registry](https://github.com/agentic-community/mcp-gateway-registry) ⭐ 1,073 | 🐛 126 | 🌐 Python | 📅 2026-11-30 - Enterprise-ready MCP Gateway & Registry that centralizes AI development tools with secure OAuth authentication, dynamic tool discovery, and unified access for both autonomous AI agents and AI coding assistants. Transform scattered MCP server chaos into governed, auditable tool access with Keycloak/Entra integration.
 * [Microsoft MCP Gateway](https://github.com/microsoft/mcp-gateway) ⭐ 928 | 🐛 14 | 🌐 C# | 📅 2026-11-21 - MCP Gateway is a reverse proxy and management layer for Model Context Protocol (MCP) servers, enabling scalable, session-aware routing and lifecycle management of MCP servers in Kubernetes environments.
 * [FLUJO](https://github.com/mario-andreschak/FLUJO) ⭐ 677 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-29 - Local-first MCP client and visual agent builder that re-exposes configured MCP servers to other clients over Streamable HTTP, with centralized server configuration, encrypted credentials, and a web UI for inspecting tools, resources, and prompts.
 * [Nexus](https://github.com/Nexus-Router/nexus) ⭐ 442 | 🐛 28 | 🌐 Rust | 📅 2026-03-16 - Plug in all your MCP servers and LLMs.
-* [mcpproxy-go](https://github.com/smart-mcp-proxy/mcpproxy-go) ⭐ 439 | 🐛 28 | 🌐 Go | 📅 2026-11-29 - Open-source local MCP proxy server. Routes multiple MCP servers through a single endpoint with BM25 tool filtering, activity logging, quarantine security, and web UI.
-* [MCP Mesh](https://github.com/decocms/studio) ⭐ 419 | 🐛 251 | 🌐 TypeScript | 📅 2026-11-29 - Open-source MCP control plane that routes all MCP traffic through one governed endpoint. Features RBAC (OAuth 2.1 + API keys), encrypted token vault, runtime strategies as gateways for smart tool selection, Virtual MCPs for composing toolsets, and full OpenTelemetry observability. Multi-tenant with org scoping.
-* [Lasso MCP Gateway](https://github.com/lasso-security/mcp-gateway) ⭐ 402 | 🐛 18 | 🌐 Python | 📅 2026-01-22 - A plugin-based gateway that orchestrates other MCPs and allows developers to build upon it enterprise-grade agents.
+* [mcpproxy-go](https://github.com/smart-mcp-proxy/mcpproxy-go) ⭐ 439 | 🐛 33 | 🌐 Go | 📅 2026-11-30 - Open-source local MCP proxy server. Routes multiple MCP servers through a single endpoint with BM25 tool filtering, activity logging, quarantine security, and web UI.
+* [MCP Mesh](https://github.com/decocms/studio) ⭐ 419 | 🐛 252 | 🌐 TypeScript | 📅 2026-11-30 - Open-source MCP control plane that routes all MCP traffic through one governed endpoint. Features RBAC (OAuth 2.1 + API keys), encrypted token vault, runtime strategies as gateways for smart tool selection, Virtual MCPs for composing toolsets, and full OpenTelemetry observability. Multi-tenant with org scoping.
+* [Lasso MCP Gateway](https://github.com/lasso-security/mcp-gateway) ⭐ 402 | 🐛 19 | 🌐 Python | 📅 2026-01-22 - A plugin-based gateway that orchestrates other MCPs and allows developers to build upon it enterprise-grade agents.
 
 ## Commercial MCP Gateways
 
@@ -57,4 +57,4 @@ A list of awesome MCP Gateway Products. [Open a pull request](https://github.com
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
